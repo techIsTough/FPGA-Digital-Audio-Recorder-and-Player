@@ -1,0 +1,2 @@
+verilog work "../Codes/i2c_controller.v"
+verilog work "../Codes/i2c_av_config.v"

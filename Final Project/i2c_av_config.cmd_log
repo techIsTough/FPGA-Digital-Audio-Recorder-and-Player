@@ -1,0 +1,6 @@
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/i2c_av_config.xst" -ofn "/home/ise/FinalFinalProject/i2c_av_config.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -i -p xc6slx45-csg484-3 i2c_av_config.ngc i2c_av_config.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o i2c_av_config_map.ncd i2c_av_config.ngd i2c_av_config.pcf 
+par -w -intstyle ise -ol high -mt off i2c_av_config_map.ncd i2c_av_config.ncd i2c_av_config.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml i2c_av_config.twx i2c_av_config.ncd -o i2c_av_config.twr i2c_av_config.pcf 
+bitgen -intstyle ise -f i2c_av_config.ut i2c_av_config.ncd 

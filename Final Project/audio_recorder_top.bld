@@ -1,0 +1,117 @@
+Release 14.7 ngdbuild P.20131013 (lin64)
+Copyright (c) 1995-2013 Xilinx, Inc.  All rights reserved.
+
+Command Line: /opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/unwrapped/ngdbuild -intstyle
+ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p
+xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd
+
+Reading NGO file
+"/home/joshua/Downloads/FinalFinalProject/audio_recorder_top.ngc" ...
+Gathering constraint information from source properties...
+Done.
+
+Annotating constraints to design from ucf file "final_project.ucf" ...
+Resolving constraint associations...
+Checking Constraint Associations...
+INFO:ConstraintSystem:178 - TNM 'sys_clk_pin', used in period specification
+   'TS_sys_clk_pin', was traced into PLL_ADV instance
+   u_ram/u_memory_interface/memc3_infrastructure_inst/u_pll_adv. The following
+   new TNM groups and period specifications were generated at the PLL_ADV
+   output(s): 
+   CLKOUT3: <TIMESPEC
+   TS_u_ram_u_memory_interface_memc3_infrastructure_inst_mcb_drp_clk_bufg_in =
+   PERIOD
+   "u_ram_u_memory_interface_memc3_infrastructure_inst_mcb_drp_clk_bufg_in"
+   TS_sys_clk_pin * 0.75 HIGH 50%>
+
+INFO:ConstraintSystem:178 - TNM 'sys_clk_pin', used in period specification
+   'TS_sys_clk_pin', was traced into PLL_ADV instance
+   u_ram/u_memory_interface/memc3_infrastructure_inst/u_pll_adv. The following
+   new TNM groups and period specifications were generated at the PLL_ADV
+   output(s): 
+   CLKOUT1: <TIMESPEC
+   TS_u_ram_u_memory_interface_memc3_infrastructure_inst_clk_2x_180 = PERIOD
+   "u_ram_u_memory_interface_memc3_infrastructure_inst_clk_2x_180"
+   TS_sys_clk_pin * 6 PHASE 0.833333333 ns HIGH 50%>
+
+INFO:ConstraintSystem:178 - TNM 'sys_clk_pin', used in period specification
+   'TS_sys_clk_pin', was traced into PLL_ADV instance
+   u_ram/u_memory_interface/memc3_infrastructure_inst/u_pll_adv. The following
+   new TNM groups and period specifications were generated at the PLL_ADV
+   output(s): 
+   CLKOUT0: <TIMESPEC
+   TS_u_ram_u_memory_interface_memc3_infrastructure_inst_clk_2x_0 = PERIOD
+   "u_ram_u_memory_interface_memc3_infrastructure_inst_clk_2x_0" TS_sys_clk_pin
+   * 6 HIGH 50%>
+
+INFO:ConstraintSystem:178 - TNM 'sys_clk_pin', used in period specification
+   'TS_sys_clk_pin', was traced into PLL_ADV instance
+   u_ram/u_memory_interface/memc3_infrastructure_inst/u_pll_adv. The following
+   new TNM groups and period specifications were generated at the PLL_ADV
+   output(s): 
+   CLKOUT2: <TIMESPEC
+   TS_u_ram_u_memory_interface_memc3_infrastructure_inst_clk0_bufg_in = PERIOD
+   "u_ram_u_memory_interface_memc3_infrastructure_inst_clk0_bufg_in"
+   TS_sys_clk_pin * 0.375 HIGH 50%>
+
+INFO:ConstraintSystem:178 - TNM
+   'u_ram_u_memory_interface_memc3_infrastructure_inst_clk0_bufg_in', used in
+   period specification
+   'TS_u_ram_u_memory_interface_memc3_infrastructure_inst_clk0_bufg_in', was
+   traced into DCM_SP instance u_clk100/dcm_sp_inst. The following new TNM
+   groups and period specifications were generated at the DCM_SP output(s): 
+   CLKFX: <TIMESPEC TS_u_clk100_clkfx = PERIOD "u_clk100_clkfx"
+   TS_u_ram_u_memory_interface_memc3_infrastructure_inst_clk0_bufg_in *
+   2.666666667 HIGH 50%>
+
+INFO:ConstraintSystem:178 - TNM 'u_clk100_clkfx', used in period specification
+   'TS_u_clk100_clkfx', was traced into PLL_ADV instance PLL_ADV. The following
+   new TNM groups and period specifications were generated at the PLL_ADV
+   output(s): 
+   CLKOUT1: <TIMESPEC TS_AUD_XCK_OBUF = PERIOD "AUD_XCK_OBUF" TS_u_clk100_clkfx
+   * 0.112903226 HIGH 50%>
+
+INFO:ConstraintSystem:178 - TNM 'u_clk100_clkfx', used in period specification
+   'TS_u_clk100_clkfx', was traced into PLL_ADV instance PLL_ADV. The following
+   new TNM groups and period specifications were generated at the PLL_ADV
+   output(s): 
+   CLKOUT0: <TIMESPEC TS_u_audio_pll_clkout0 = PERIOD "u_audio_pll_clkout0"
+   TS_u_clk100_clkfx * 0.5 HIGH 50%>
+
+Done...
+
+WARNING:NgdBuild:1212 - User specified non-default attribute value (26.666000)
+   was detected for the CLKIN_PERIOD attribute on DCM "u_clk100/dcm_sp_inst". 
+   This does not match the PERIOD constraint value (37500 KHz.).  The
+   uncertainty calculation will use the non-default attribute value.  This could
+   result in incorrect uncertainty calculated for DCM output clocks.
+WARNING:NgdBuild:1440 - User specified non-default attribute value (9.999) was
+   detected for the CLKIN1_PERIOD attribute on PLL
+   "u_ram/u_memory_interface/memc3_infrastructure_inst/u_pll_adv".  This does
+   not match the PERIOD constraint value (100000 KHz.).  The uncertainty
+   calculation will use the PERIOD constraint value.  This could result in
+   incorrect uncertainty calculated for PLL output clocks.
+Checking expanded design ...
+WARNING:NgdBuild:443 - SFF primitive 'CPU/pblaze_cpu/k_write_strobe_flop' has
+   unconnected output pin
+WARNING:NgdBuild:440 - FF primitive 'CPU/pblaze_cpu/interrupt_ack_flop' has
+   unconnected output pin
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+NGDBUILD Design Results Summary:
+  Number of errors:     0
+  Number of warnings:   4
+
+Total memory usage is 624924 kilobytes
+
+Writing NGD file "audio_recorder_top.ngd" ...
+Total REAL time to NGDBUILD completion:  1 sec
+Total CPU time to NGDBUILD completion:   1 sec
+
+Writing NGDBUILD log file "audio_recorder_top.bld"...

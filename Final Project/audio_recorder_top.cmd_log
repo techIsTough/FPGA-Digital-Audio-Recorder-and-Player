@@ -1,0 +1,80 @@
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+xst -intstyle ise -ifn "/home/ise/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/ise/FinalFinalProject/audio_recorder_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+xst -intstyle ise -ifn "/home/joshua/Downloads/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/joshua/Downloads/FinalFinalProject/audio_recorder_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+xst -intstyle ise -ifn "/home/joshua/Downloads/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/joshua/Downloads/FinalFinalProject/audio_recorder_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+xst -intstyle ise -ifn "/home/joshua/Downloads/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/joshua/Downloads/FinalFinalProject/audio_recorder_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
+xst -intstyle ise -ifn "/home/joshua/Downloads/FinalFinalProject/audio_recorder_top.xst" -ofn "/home/joshua/Downloads/FinalFinalProject/audio_recorder_top.syr" 
+ngdbuild -intstyle ise -dd _ngo -sd ipcore_dir -nt timestamp -uc final_project.ucf -p xc6slx45-csg484-3 audio_recorder_top.ngc audio_recorder_top.ngd  
+map -intstyle ise -p xc6slx45-csg484-3 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o audio_recorder_top_map.ncd audio_recorder_top.ngd audio_recorder_top.pcf 
+par -w -intstyle ise -ol high -mt off audio_recorder_top_map.ncd audio_recorder_top.ncd audio_recorder_top.pcf 
+trce -intstyle ise -v 3 -s 3 -n 3 -fastpaths -xml audio_recorder_top.twx audio_recorder_top.ncd -o audio_recorder_top.twr audio_recorder_top.pcf -ucf final_project.ucf 
+bitgen -intstyle ise -f audio_recorder_top.ut audio_recorder_top.ncd 
